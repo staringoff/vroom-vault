@@ -1,15 +1,15 @@
-# Vroom-Vault
+# Vroom Vault
 
 ## Project Overview
 
-Vroom Vault is a relational database project developed to translate business requirements into a structured database solution. The project focused on designing a normalized database, creating relationships between entities, and developing SQL queries to organize and retrieve data efficiently.
+Vroom Vault is a relational database design project developed to translate business requirements into a structured database solution. The project focused on designing a database system, defining relationships between entities, implementing SQL-based database structures, and generating reports through data queries.
 
 ## Project Objectives
 
-- Design a normalized relational database
-- Translate business requirements into an Entity Relationship Diagram (ERD)
-- Develop SQL tables, relationships, and queries
-- Demonstrate effective database design and data organization
+- Translate business requirements into a relational database design
+- Develop conceptual and logical database models
+- Create database structures using SQL
+- Organize and retrieve information through SQL queries and reports
 
 ## Technologies Used
 
@@ -23,26 +23,25 @@ Vroom Vault is a relational database project developed to translate business req
 
 ## Database Design Overview
 
-The project followed the database design process by identifying business requirements, defining entities and relationships, normalizing data structures, implementing the database using SQL, and validating the solution through SQL queries.
+The project followed a structured database development process by analyzing business requirements, defining entities and relationships, designing a logical database model, implementing the database using SQL, and validating the solution through sample data and reporting queries.
 
 ## My Contributions
 
-- Designed the relational database structure from business requirements.
-- Created entity relationship diagrams (ERDs) and relational data models.
-- Developed SQL scripts to create tables, define relationships, and query data.
-- Validated the database by testing queries and confirming expected results.
+- Designed a relational database system by translating business requirements into entities, relationships, and structured data models.
+- Created entity relationship diagrams (ERDs) and developed logical database designs.
+- Implemented database structures using SQL, including table creation, relationships, and data insertion.
+- Developed SQL queries to retrieve and analyze data for project reports.
 
 ## Skills Demonstrated
 
 - Relational Database Design
+- Entity Relationship Modeling (ERDs)
 - Data Modeling
 - SQL Development
 - Data Querying
-- Database Normalization
 - Technical Documentation
 - Problem Solving
 
 ## Key Takeaways
 
-This project strengthened my understanding of relational database design by demonstrating how business requirements can be translated into a structured database solution. It also reinforced the importance of data integrity, normalization, and well-designed relationships when building scalable database systems.
-
+This project strengthened my understanding of how business requirements are transformed into functional database solutions. Through designing, implementing, and querying a relational database, I gained experience organizing structured data, defining relationships between entities, and using SQL to support data-driven decision making.
